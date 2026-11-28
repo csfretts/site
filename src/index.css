@@ -1,28 +1,26 @@
 :root {
-  --bg: #0a0a0f;
-  --bg-elevated: #11111a;
-  --bg-card: #16161f;
-  --bg-card-hover: #1c1c2a;
-  --border: #2a2a3e;
-  --border-hover: #3a3a54;
+  --bg: #e8fdf5;
+  --bg-elevated: #ffffff;
+  --bg-card: #f0fef8;
+  --bg-card-hover: #e0fce8;
 
-  --text: #f0f0f5;
-  --text-muted: #8a8a9a;
-  --text-dim: #5a5a6e;
+  --text: #1a2e24;
+  --text-muted: #4a6b56;
+  --text-dim: #6a8b76;
 
-  --accent: #00d4aa;
-  --accent-dim: #00d4aa33;
-  --accent-strong: #00ffcc;
+  --accent: #00c896;
+  --accent-dim: #00c89622;
+  --accent-strong: #00b085;
 
   --accent-warm: #ff6b6b;
-  --accent-warm-dim: #ff6b6b33;
+  --accent-warm-dim: #ff6b6b22;
 
-  --focus: #00d4aa;
+  --focus: #00c896;
 
-  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
-  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
-  --shadow-lg: 0 12px 40px rgba(0, 0, 0, 0.5);
-  --shadow-glow: 0 0 30px rgba(0, 212, 170, 0.15);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 12px 40px rgba(0, 0, 0, 0.1);
+  --shadow-glow: 0 0 30px rgba(0, 200, 150, 0.25);
 
   --radius-sm: 6px;
   --radius-md: 12px;
@@ -40,32 +38,41 @@
   --container-pad: 24px;
 
   --header-height: 72px;
+
+  --mint-50: #f0fef8;
+  --mint-100: #dcfddc;
+  --mint-200: #b9f9ba;
+  --mint-300: #86f087;
+  --mint-400: #4ade56;
+  --mint-500: #22c55e;
+  --mint-600: #16a34a;
+  --mint-700: #15803d;
+  --mint-800: #166534;
+  --mint-900: #14532d;
 }
 
-@media (prefers-color-scheme: light) {
+@media (prefers-color-scheme: dark) {
   :root {
-    --bg: #fafafa;
-    --bg-elevated: #ffffff;
-    --bg-card: #ffffff;
-    --bg-card-hover: #f5f5f7;
-    --border: #e0e0e8;
-    --border-hover: #d0d0dc;
+    --bg: #0a1a12;
+    --bg-elevated: #0f2a1e;
+    --bg-card: #143826;
+    --bg-card-hover: #1a4a30;
 
-    --text: #1a1a2e;
-    --text-muted: #6a6a7a;
-    --text-dim: #9a9aab;
+    --text: #e8fdf5;
+    --text-muted: #86f087;
+    --text-dim: #4ade56;
 
-    --accent: #00a885;
-    --accent-dim: #00a88522;
-    --accent-strong: #008a6e;
+    --accent: #4ade56;
+    --accent-dim: #4ade5622;
+    --accent-strong: #86f087;
 
-    --accent-warm: #e04a4a;
-    --accent-warm-dim: #e04a4a22;
+    --accent-warm: #ff6b6b;
+    --accent-warm-dim: #ff6b6b22;
 
-    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
-    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
-    --shadow-lg: 0 12px 40px rgba(0, 0, 0, 0.12);
-    --shadow-glow: 0 0 30px rgba(0, 168, 133, 0.15);
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 12px 40px rgba(0, 0, 0, 0.5);
+    --shadow-glow: 0 0 30px rgba(74, 222, 86, 0.25);
   }
 }
 
@@ -300,4 +307,46 @@ pre code {
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+}
+
+/* ========================================
+   ZELDA THEME ADDITIONS
+======================================== */
+.triforce {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.triforce-triangle {
+  width: 0;
+  height: 0;
+  border-left: 12px solid transparent;
+  border-right: 12px solid transparent;
+  border-bottom: 20px solid var(--accent);
+}
+
+.triforce-triangle.top {
+  margin-bottom: -6px;
+}
+
+.triforce-triangle.bottom {
+  margin-top: -6px;
+}
+
+.zelda-font {
+  font-family: 'Cinzel', 'Trajan Pro', Georgia, serif;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+.rupee-green { color: #2ecc71; }
+.rupee-blue { color: #3498db; }
+.rupee-red { color: #e74c3c; }
+.rupee-purple { color: #9b59b6; }
+.rupee-gold { color: #f1c40f; }
+
+.hylian-text {
+  font-family: 'Triforce', 'Hylian', cursive;
 }

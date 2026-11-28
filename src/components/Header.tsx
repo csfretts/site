@@ -2,11 +2,9 @@ import { useState, useEffect } from 'react'
 import { Link } from './Link'
 
 const navItems = [
-  { href: '#about', label: 'About' },
-  { href: '#experience', label: 'Experience' },
-  { href: '#projects', label: 'Projects' },
-  { href: '#skills', label: 'Skills' },
-  { href: '#contact', label: 'Contact' },
+  { href: '#games', label: 'Games' },
+  { href: '#characters', label: 'Characters' },
+  { href: '#lore', label: 'Lore' },
 ]
 
 export function Header() {
@@ -27,9 +25,15 @@ export function Header() {
       role="banner"
     >
       <div className="container header-inner">
-        <Link to="/" className="logo" aria-label="My Site — Home">
-          <span className="logo-mark" aria-hidden="true">MS</span>
-          <span className="logo-text">My Site</span>
+        <Link to="/" className="logo" aria-label="Zelda Fan Page — Home">
+          <span className="logo-mark" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M14 4 L6 26 L22 26 Z" stroke="currentColor" strokeWidth="2" fill="currentColor" strokeLinejoin="round"/>
+              <path d="M14 10 L6 26" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/>
+              <path d="M14 10 L22 26" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/>
+            </svg>
+          </span>
+          <span className="logo-text zelda-font">Zelda Fan Page</span>
         </Link>
 
         <nav className={`nav ${mobileOpen ? 'open' : ''}`} role="navigation" aria-label="Main navigation">
@@ -41,11 +45,6 @@ export function Header() {
                 </Link>
               </li>
             ))}
-            <li>
-              <Link to="#contact" className="btn btn-primary nav-cta" smooth>
-                Get in Touch
-              </Link>
-            </li>
           </ul>
         </nav>
 
