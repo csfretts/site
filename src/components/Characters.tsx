@@ -70,6 +70,24 @@ const characters = [
     games: ['OoT, WW, BotW, TotK'],
     color: 'rupee-green',
     icon: '🌳'
+  },
+  {
+    name: 'Beedle',
+    title: 'Traveling Merchant',
+    description: 'The indefatigable beetle-loving merchant found at stables across Hyrule. Sells arrows, materials, and unique treasures. His love for beetles is legendary — "Beedle\'s the name, bugs are my game!"',
+    traits: ['Traveling Salesman', 'Beetle Collector', 'Stable Regular', 'Rare Goods'],
+    games: ['WW, PH, ST, SS, BotW, TotK'],
+    color: 'rupee-gold',
+    icon: '🐛'
+  },
+  {
+    name: 'King Rhoam',
+    title: 'King of Hyrule',
+    description: 'Zelda\'s father and the last king of Hyrule before the Calamity. In BotW, appears as a ghost guiding Link on the Great Plateau. Sacrificed himself to seal Calamity Ganon for 100 years.',
+    traits: ['Royal Bloodline', 'Calamity Knowledge', 'Great Plateau Guide', 'Sacrificial Seal'],
+    games: ['BotW, TotK (memories)'],
+    color: 'rupee-blue',
+    icon: '👑'
   }
 ]
 
