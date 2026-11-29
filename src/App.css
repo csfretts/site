@@ -101,6 +101,83 @@
   animation: patternMove 60s linear infinite;
 }
 
+/* Fi from Skyward Sword - follows mouse everywhere */
+.fi-character {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 320px;
+  height: auto;
+  pointer-events: none;
+  z-index: 9999;
+  will-change: transform;
+}
+
+.fi-image {
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 0 40px rgba(74, 222, 86, 0.5));
+  transition: filter 0.3s ease;
+}
+
+.fi-character:hover .fi-image {
+  filter: drop-shadow(0 0 60px rgba(74, 222, 86, 0.8));
+}
+
+@media (max-width: 1024px) {
+  .fi-character {
+    width: 260px;
+  }
+}
+
+@media (max-width: 768px) {
+  .fi-character {
+    display: none;
+  }
+}
+
+/* Tri from Echoes of Wisdom - floating on left side */
+.tri-character {
+  position: absolute;
+  left: 5%;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 280px;
+  height: auto;
+  pointer-events: none;
+  z-index: 2;
+  animation: triFloat 8s ease-in-out infinite;
+}
+
+@keyframes triFloat {
+  0%, 100% { transform: translateY(-50%) translateX(0) rotate(1deg); }
+  50% { transform: translateY(-50%) translateX(10px) rotate(-1deg); }
+}
+
+.tri-image {
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 0 40px rgba(241, 196, 15, 0.5));
+  transition: filter 0.3s ease;
+}
+
+.tri-character:hover .tri-image {
+  filter: drop-shadow(0 0 60px rgba(241, 196, 15, 0.8));
+}
+
+@media (max-width: 1024px) {
+  .tri-character {
+    width: 220px;
+    left: 2%;
+  }
+}
+
+@media (max-width: 768px) {
+  .tri-character {
+    display: none;
+  }
+}
+
 @keyframes patternMove {
   0% { background-position: 0 0; }
   100% { background-position: 60px 60px; }

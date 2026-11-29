@@ -1,9 +1,13 @@
 import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 
-export default defineConfig({
+export default defineConfig(({ mode }) => ({
   plugins: [react()],
-  base: '/site/',
+  base: mode === 'production' ? '/site/' : './',
+  server: {
+    port: 5173,
+    host: true,
+  },
   build: {
     outDir: 'dist',
     assetsDir: 'assets',
@@ -14,4 +18,4 @@ export default defineConfig({
       },
     },
   },
-})
+}))

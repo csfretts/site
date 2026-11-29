@@ -1,4 +1,10 @@
-<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="32" height="32" rx="8" fill="#0a0a0f"/>
-  <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="16" fill="#00d4aa">MS</text>
+<svg width="32" height="32" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(6, 8) scale(0.6)">
+    <!-- Top triangle (Wisdom) - bright gold -->
+    <polygon points="50,0 75,50 25,50" fill="#f1c40f"/>
+    <!-- Bottom left (Courage) - darker gold -->
+    <polygon points="25,50 50,100 0,100" fill="#f39c12"/>
+    <!-- Bottom right (Power) - amber -->
+    <polygon points="75,50 100,100 50,100" fill="#e67e22"/>
+  </g>
 </svg>

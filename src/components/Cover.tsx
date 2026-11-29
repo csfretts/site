@@ -1,5 +1,19 @@
 import { Link } from './Link'
 
+// Tri from Echoes of Wisdom - decorative side character
+function Tri() {
+  return (
+    <div className="tri-character" aria-hidden="true">
+      <img
+        src="/tri-eow.png"
+        alt="Tri from Echoes of Wisdom"
+        className="tri-image"
+        loading="lazy"
+      />
+    </div>
+  )
+}
+
 export function Cover() {
   return (
     <section className="cover" aria-labelledby="cover-title">
@@ -35,6 +49,8 @@ export function Cover() {
             <div className="triforce-triangle bottom"></div>
           </div>
         </div>
+        {/* Tri from Echoes of Wisdom - floating on the left side */}
+        <Tri />
         <div className="particles" aria-hidden="true"></div>
         <div className="cover-pattern" aria-hidden="true"></div>
       </div>
@@ -65,11 +81,25 @@ export function Cover() {
             </Link>
           </div>
           <div className="cover-triforce" aria-hidden="true">
-            <div className="triforce">
-              <div className="triforce-triangle top"></div>
-              <div className="triforce-triangle bottom"></div>
-              <div className="triforce-triangle bottom"></div>
-            </div>
+            <svg width="28" height="28" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" className="cover-triforce-svg">
+              <defs>
+                <linearGradient id="coverTriforceGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stopColor="#f1c40f"/>
+                  <stop offset="50%" stopColor="#f39c12"/>
+                  <stop offset="100%" stopColor="#e67e22"/>
+                </linearGradient>
+              </defs>
+              {/* Top triangle (Wisdom) */}
+              <polygon points="50,0 75,50 25,50" fill="url(#coverTriforceGrad)"/>
+              {/* Bottom left (Courage) */}
+              <polygon points="25,50 50,100 0,100" fill="url(#coverTriforceGrad)"/>
+              {/* Bottom right (Power) */}
+              <polygon points="75,50 100,100 50,100" fill="url(#coverTriforceGrad)"/>
+              {/* Inner highlight triangles for depth */}
+              <polygon points="50,7 72,49 28,49" fill="none" stroke="url(#coverTriforceGrad)" strokeWidth="2" opacity="0.6"/>
+              <polygon points="28,49 50,93 7,93" fill="none" stroke="url(#coverTriforceGrad)" strokeWidth="2" opacity="0.6"/>
+              <polygon points="72,49 93,93 50,93" fill="none" stroke="url(#coverTriforceGrad)" strokeWidth="2" opacity="0.6"/>
+            </svg>
             <span className="triforce-label">Courage • Wisdom • Power</span>
           </div>
         </div>
