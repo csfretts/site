@@ -5,7 +5,7 @@ export function Fi() {
   const [position, setPosition] = useState({ x: 0, y: 0 })
   const [size, setSize] = useState(320) // Default full size
   const targetRef = useRef({ x: 0, y: 0 })
-  const rafRef = useRef<number>()
+  const rafRef = useRef<number | undefined>()
   const initializedRef = useRef(false)
 
   useEffect(() => {
