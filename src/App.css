@@ -176,6 +176,15 @@
   .tri-character {
     width: 140px;
     left: 2%;
+    top: 5%;
+  }
+}
+
+@media (max-width: 480px) {
+  .tri-character {
+    width: 120px;
+    left: 2%;
+    top: 3%;
   }
 }
 
