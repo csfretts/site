@@ -132,7 +132,8 @@
 
 @media (max-width: 768px) {
   .fi-character {
-    display: none;
+    width: 160px;
+    right: 2%;
   }
 }
 
@@ -174,7 +175,8 @@
 
 @media (max-width: 768px) {
   .tri-character {
-    display: none;
+    width: 140px;
+    left: 2%;
   }
 }
 
