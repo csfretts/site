@@ -141,8 +141,7 @@
 .tri-character {
   position: absolute;
   left: 5%;
-  top: 50%;
-  transform: translateY(-50%);
+  top: 10%;
   width: 280px;
   height: auto;
   pointer-events: none;
@@ -151,8 +150,8 @@
 }
 
 @keyframes triFloat {
-  0%, 100% { transform: translateY(-50%) translateX(0) rotate(1deg); }
-  50% { transform: translateY(-50%) translateX(10px) rotate(-1deg); }
+  0%, 100% { transform: translateX(0) rotate(1deg); }
+  50% { transform: translateX(10px) rotate(-1deg); }
 }
 
 .tri-image {
