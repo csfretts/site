@@ -1,11 +1,12 @@
 import { Link } from './Link'
+import { BASE_URL } from '../lib/utils'
 
 // Tri from Echoes of Wisdom - decorative side character
 function Tri() {
   return (
     <div className="tri-character" aria-hidden="true">
       <img
-        src="/tri-eow.png"
+        src={`${BASE_URL}tri-eow.png`}
         alt="Tri from Echoes of Wisdom"
         className="tri-image"
         loading="lazy"

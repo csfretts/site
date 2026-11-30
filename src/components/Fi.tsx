@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef } from 'react'
+import { BASE_URL } from '../lib/utils'
 
 // Fi from Skyward Sword - follows mouse everywhere on page
 export function Fi() {
@@ -62,7 +63,7 @@ export function Fi() {
       }}
     >
       <img
-        src="/fi-artwork.png"
+        src={`${BASE_URL}fi-artwork.png`}
         alt="Fi from Skyward Sword"
         className="fi-image"
         loading="lazy"
